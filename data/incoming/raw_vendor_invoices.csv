@@ -1,0 +1,9 @@
+invoice_id,raw_vendor_name,invoice_amount_usd,invoice_date
+INV-5001,BioSynth Pharmaceuticals,14500.00,2026-12-10
+INV-5002,  biosynth pharma pvt. ltd. ,8200.50,2026-12-11
+INV-5003,BioLabs Nordic Inc.,6400.00,2026-12-12
+INV-5004,Appolo Clinical Res.,11200.00,2026-12-13
+INV-5005,CryoMed Biologics AG,9500.00,2026-12-14
+INV-5006,Apex Theraputics GmbH,4300.00,2026-12-15
+INV-5007,MedStar Global Logistics,2900.00,2026-12-16
+INV-5008,Sunrise Healthcare Supplies,1750.00,2026-12-17
